@@ -1,0 +1,10 @@
+    getActiveUsers(users) {
+        let kimenet = []
+        for (let i in users) {
+            if (users[i].isActive === true) {
+                kimenet.push(users[i])
+            }
+        }
+        return kimenet;
+
+    }
